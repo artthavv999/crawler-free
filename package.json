@@ -16,7 +16,7 @@
     "cli:manifests": "node cli/manifests.mjs"
   },
   "dependencies": {
-    "robots-parser": "3.0.1"
+    "robots-parser": "3.1.1"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "0.23.0",
